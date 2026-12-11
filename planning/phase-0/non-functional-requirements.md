@@ -1,0 +1,17 @@
+# Requisitos no funcionales
+
+Los siguientes criterios son **propuestos**. Los objetivos numéricos, perfiles de carga, matriz de compatibilidad y plazos de retención quedan pendientes hasta disponer de evidencia y una justificación ligada al público o a la operación.
+
+| ID | Área | Objetivo y justificación | Evidencia y decisión pendiente |
+| --- | --- | --- | --- |
+| RNF-01 | Seguridad | Limitar acciones y visibilidad según la identidad y el permiso aplicable. La plataforma combina acceso público con información personal y decisiones editoriales. | Probar recorridos permitidos y denegados de RF-02 y RF-07 a RF-11. Completar el [diseño de seguridad](security-design.md) y acordar criterios de aceptación de riesgo. |
+| RNF-02 | Rendimiento | Mantener fluida la exploración y lectura en condiciones representativas del público. El catálogo incluye medios y una búsqueda. | Medir landing, listado, búsqueda y lectura con contenido y redes representativas. Definir objetivos a partir de la línea base y los contextos de uso. |
+| RNF-03 | Accesibilidad | Permitir leer y contribuir con teclado y tecnologías de asistencia. El material técnico incluye código, imágenes y videos. | Probar estructura semántica, orden de foco, formularios, contraste, alternativas textuales y recursos audiovisuales. Elegir estándar, nivel y alcance con una razón explícita. |
+| RNF-04 | Privacidad | Limitar la recopilación, exposición y retención de datos personales. Perfiles, cuentas, trazabilidad y videos externos tienen audiencias y finalidades distintas. | Completar inventario de datos y finalidad. Verificar visibilidad, conservación y solicitudes de cuenta según PROD-04. Revisar flujos hacia terceros con PROD-06. |
+| RNF-05 | Mantenibilidad | Poder cambiar contenido, interfaz y API con límites claros y pruebas reproducibles. Es un proyecto personal que aspira a recibir aportes. | Revisar contrato, límites, ADR y recorridos de prueba. Documentar cómo reproducir la verificación en un entorno limpio cuando exista implementación. |
+| RNF-06 | Escalabilidad | Entender el efecto de aumentar publicaciones, traducciones, revisiones y lectores antes de comprometer capacidad. | Acordar un escenario de crecimiento, medir sus cuellos de botella y justificar cuándo revisar los límites del despliegue inicial. |
+| RNF-07 | Disponibilidad y recuperación | Recuperar catálogo y datos editoriales ante un fallo con una pérdida y espera acordes con su valor. | Definir dependencias, objetivos de disponibilidad, RPO y RTO con base en tolerancia a la pérdida y coste operativo. Medir un ejercicio de restauración y contrastarlo con lo acordado. |
+| RNF-08 | Compatibilidad | Mantener el recorrido principal en los navegadores, dispositivos e idiomas elegidos. Código y medios pueden comportarse de forma diferente. | Seleccionar una matriz según el público y probar navegación, lectura, guardados y contribución. Incluir la presentación de español e inglés según PROD-03. |
+| RNF-09 | Observabilidad | Poder diagnosticar fallos de lectura, publicación e infraestructura y revisar acciones sensibles. | Describir señales, responsables y respuesta. Comprobar que se puede rastrear un fallo simulado y un cambio editorial sin exponer datos privados en los registros. |
+
+Para cada objetivo acordado registrar recorrido, método, entorno, datos de prueba, resultado esperado y justificación. Si falta evidencia, dejar la cifra pendiente. Usar [arquitectura](architecture.md) para ubicar la verificación y [Definition of Done](definition-of-done.md) para conservar sus resultados.
