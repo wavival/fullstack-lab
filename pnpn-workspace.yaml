@@ -1,0 +1,6 @@
+packages:
+  - web
+  - ui
+  - docs
+  - page
+  - api
